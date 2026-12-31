@@ -5,7 +5,6 @@ I build low-level networking and security tools.
 
 - Working on [**SPIDER**](https://github.com/guymolnar/spider), an inline intrusion prevention system for Linux routers. It already blocks ICMP floods and counters ARP spoofing, with more detectors in progress.
 - Learning Linux kernel networking (netfilter), Docker and Windows internals
-- Looking for a part-time or student role in cybersecurity or C++ development
 
 ### Featured projects
 
