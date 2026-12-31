@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Guy Molnar</h1>
 <h3 align="center">C++ developer | Networking & security | Final-year Magshimim student</h3>
 
-I build low-level networking and security tools, mostly in C++, with C, C# and Python where they fit.
+I build low-level networking and security tools
 
 - Working on [**SPIDER**](https://github.com/guymolnar/spider), an inline intrusion prevention system for Linux routers. It already blocks ICMP floods and counters ARP spoofing, with more detectors in progress.
 - Learning Linux kernel networking (netfilter), Docker and Windows internals
